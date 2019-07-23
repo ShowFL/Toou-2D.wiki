@@ -1,4 +1,4 @@
-T2D apis
+T2D Apis
 * [TAwesomeIcon](#)
 * [TBadge](#)
 * [TButton](#)
