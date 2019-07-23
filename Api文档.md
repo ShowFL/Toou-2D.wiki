@@ -1,5 +1,5 @@
-#### [TAwesomeIcon](#)
-#### [TBadge](#)
+#### TAwesomeIcon
+#### TBadge
 #### [TButton](#)
 #### [TDialog](#)
 #### [TFpsMonitor](#)
