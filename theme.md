@@ -1,6 +1,6 @@
 #   Application theme
 
-[![](https://img.shields.io/badge/CN-中文传送门-blue?style=for-the-badge)](./theme_cn.md)
+[![](https://img.shields.io/badge/CN-中文传送门-blue?style=for-the-badge)](https://github.com/ShowFL/Toou-2D/wiki/theme_cn)
 
 ##  About the theme
 

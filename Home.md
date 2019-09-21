@@ -1,6 +1,6 @@
 #    About the Toou team
 
-[![](https://img.shields.io/badge/CN-中文传送门-blue?style=for-the-badge)](./Home_cn.md)
+[![](https://img.shields.io/badge/CN-中文传送门-blue?style=for-the-badge)](https://github.com/ShowFL/Toou-2D/wiki/Home_cn)
 
 We started to develop QML products from Qt4.7,we still use it to develop products today.
 

@@ -1,6 +1,6 @@
 #    关于Toou
 
-[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](./Home.md)
+[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](https://github.com/ShowFL/Toou-2D/wiki/Home)
 
 我们从Qt 4.7开始使用Qt和QML研发产品，一直到今天我们依然在这条路上摸爬滚打坚持着。
 

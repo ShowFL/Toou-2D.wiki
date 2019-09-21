@@ -1,6 +1,6 @@
 #    构建方法
 
-[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](./build.md)
+[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](https://github.com/ShowFL/Toou-2D/wiki/build)
 
 ##    1. 构建动态库 (.dll, .so, .dylib)
 1. 克隆项目到本地，并使用Qt Creator打开Toou-2D.pro 

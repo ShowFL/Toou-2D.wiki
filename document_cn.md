@@ -1,6 +1,6 @@
 #    Api文档
 
-[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](./document.md)
+[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](https://github.com/ShowFL/Toou-2D/wiki/Home_cnhttps://github.com/ShowFL/Toou-2D/wiki/document)
 
 ##   使用在线文档
 

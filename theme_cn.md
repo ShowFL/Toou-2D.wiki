@@ -1,6 +1,6 @@
 #    应用程序主题包
 
-[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](./theme.md)
+[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](https://github.com/ShowFL/Toou-2D/wiki/theme)
 
 ##  关于Toou2D 的Theme
 

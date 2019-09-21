@@ -1,6 +1,6 @@
 # 常见问题
 
-[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](./problems.md)
+[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](https://github.com/ShowFL/Toou-2D/wiki/problems)
 
 ##  module "Toou2D" is not installed
 解决办法：
