@@ -1,10 +1,13 @@
+# 示例大全
+
+[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](./demos.md)
 
 #    Toou音乐播放器
 
 #### 作者：钛浪
 
-* 说明：界面全部使用Toou2D开发，多主题切换。高仿网易云音乐。连接到后台数据就是一款真正的播放器。
-* 技术分析：列表呈现、动态model、灵活的布局、TableView轻松实现
+* 界面全部使用Toou2D开发，多主题切换。高仿网易云音乐。连接到后台数据就是一款真正的播放器。
+* 技术分析：列表呈现、动态model、灵活的布局、TableView轻松实现、LRC歌词解析、滚动歌词处理
 * 下载地址：[点击下载](http://oss.toou.net/github-resources/2d/t2d-musicplayer.zip)
 
 ![](http://oss.toou.net/github-resources/2d/preview_musicplayer.gif)

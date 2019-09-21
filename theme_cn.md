@@ -1,15 +1,19 @@
+#    应用程序主题包
+
+[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](./theme.md)
+
 ##  关于Toou2D 的Theme
 
-Toou2D 放弃Qt control与control2 从新定义了几十种常用控件，这些控件除了更使用简单运行高效以外，它们天生就带有皮肤样式绑定的功能。随着Android与iOS Dark模式的流行，多皮肤样式对一个应用的重要性，作者在这里就不过多阐述。废话不说切入主题：
+Toou2D 放弃Qt control与control2 从新定义了几十种常用控件，这些控件除了更使用简单运行高效以外，它们天生就带有皮肤样式绑定的功能。随着Android与iOS Dark模式的流行，多主题皮肤样式对一个应用的重要性，作者在这里就不过多阐述。
 
-## 什么是 ini文件
+## 什么是INI文件
 
 来自百度百科: [https://baike.baidu.com/item/ini文件](https://baike.baidu.com/item/ini文件)
 
-Toou2D Theme 配置放方案采用ini文件格式。（PS:听说Toou老大中意ini傻瓜模式操作的特性，繁碎的事情几个等号就可以搞定）
+Toou2D之所以使用INI来配置主题包，因为依赖于INI的简单特性，复杂的事情通过几个等号就可以搞定。
 
 ## 什么是 main.ini
-* 它是皮肤配置入口，可配置皮肤的名作者、版本、使用说明等等基础信息。
+* 它是主题配置入口，可配置主题包名、作者、版本、说明介绍等等基础信息。
 * 组件皮肤列表配置，避免管理混乱每个控件(组件)都有一个独立的皮肤ini文件来支持。这些ini皮肤配置类似于Html中的css
 
 ```
@@ -45,7 +49,7 @@ border.width   = 2
 
 * `[GROUPNAME:STATE]` group内带有冒号，冒号前面的是组件对象group name,后面是组件触发状态名。顾名思义当组件触发某个状体时执行的视觉效果，可以理解为Qml中 states:[] 同理。
 
-* `.` “小点点”带表一个皮肤绑定对象的子对象属性。例如：TButton里面的背景，TButton上的文本。请参考下面的代码片段。
+* `.` “小点点”带表一个皮肤绑定对象的子对象属性。例如：TButton里面的背景，TButton上的文本，请参考下面的代码片段。
 
 ```
 QML代码：

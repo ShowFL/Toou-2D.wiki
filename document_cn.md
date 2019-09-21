@@ -1,3 +1,7 @@
+#    Api文档
+
+[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](./document.md)
+
 ##   使用在线文档
 
 * 在线文档查阅方便,无需更新就可以查到最新版本的Api文档。

@@ -1,12 +1,13 @@
-*  [历史版本](https://github.com/ShowFL/Toou-2D/wiki/版本说明)
-* [构建Toou2D环境](https://github.com/ShowFL/Toou-2D/wiki/如何构建)
-* [玩转 Theme 与 ini](https://github.com/ShowFL/Toou-2D/wiki/如何制作theme)
-* [Demo 大全源码下载](https://github.com/ShowFL/Toou-2D/wiki/Demo欣赏)
-* [如何使用帮助文档](https://github.com/ShowFL/Toou-2D/wiki/使用文档)
-* [常见问题汇总](https://github.com/ShowFL/Toou-2D/wiki/常见问题)
-* [控件大全及效果欣赏](#)
+#    About the Toou team
 
+[![](https://img.shields.io/badge/CN-中文传送门-blue?style=for-the-badge)](./Home_cn.md)
 
-# Toou 2D 发展规划
+We started to develop QML products from Qt4.7,we still use it to develop products today.
+
+We have developed many large software projects over the years, and we would like to share these experiences with you so that you can make more good products.
+
+Members：`@ShowFL`  `@Xuin`  `@Monkey`
+
+# Toou 2D Development and planning
 
 ![](http://showfl.com/t2d.png)

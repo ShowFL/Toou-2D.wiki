@@ -1,3 +1,7 @@
+# 常见问题
+
+[![](https://img.shields.io/badge/EN-英文传送门-blue?style=for-the-badge)](./problems.md)
+
 ##  module "Toou2D" is not installed
 解决办法：
 1. 前往Toou2D项目构建目录/bin/复制所有文件
