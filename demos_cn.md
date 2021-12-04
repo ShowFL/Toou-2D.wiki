@@ -20,3 +20,13 @@
 * 下载地址：[代码整理中](#)
 
 ![](http://oss.toou.net/github-resources/2d/schedule.jpg)
+
+
+#    产前超声辅助诊断系统
+#### 作者：xuin
+
+* Toou-2D与深度学习应用结合案例。
+* 应用Toou-2D轻量化的特性，快速构建前沿技术可视化应用。
+* 演示地址：[B站视频](https://www.bilibili.com/video/BV1i34y1R7vx/)
+
+![](http://oss.xuin.net/build_with_toou_2d.jpg)
