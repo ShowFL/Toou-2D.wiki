@@ -19,3 +19,12 @@
 * Download：[No download](#)
 
 ![](http://oss.toou.net/github-resources/2d/schedule.jpg)
+
+#    PAICS System
+#### Author：xuin
+
+* Toou-2D combined with deep learning application.
+* Thanks to the lightweight characteristics of Toou-2D, the visualization application of cutting-edge technology is quickly constructed.
+* Demo：[Bilibili](https://www.bilibili.com/video/BV1i34y1R7vx/)
+
+![](http://oss.xuin.net/build_with_toou_2d.jpg)
