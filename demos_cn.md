@@ -29,4 +29,4 @@
 * 得益于Toou-2D轻量化的特性，快速构建前沿技术可视化应用。
 * 演示地址：[B站视频](https://www.bilibili.com/video/BV1i34y1R7vx/)
 
-![](http://oss.xuin.net/build_with_toou_2d.jpg)
+![](http://oss.xuin.net/build_with_toou_2d.webp)
